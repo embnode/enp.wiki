@@ -1,0 +1,1 @@
+It is protocol for CAN interface
