@@ -1,4 +1,6 @@
 Welcome to the Embedded node protocol wiki!
+## Intro
+It is enp library. It used to create user interface in embedded projects. It is саn be used in C and C++ applications. It doesn't use memory allocation. And can be simple add in your project. 
 
 ## File struct
 | file | describe |
