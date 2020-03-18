@@ -1,0 +1,1 @@
+The library allows you to use different methods of data storage. You can use your functions to work with various types of memory. The library contains payamti functions that can be rewritten.
