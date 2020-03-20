@@ -82,8 +82,8 @@ ENP_InsertNode(rootNodeList, sizeof(rootNodeList) / sizeof(ENP_Node_t));
 ##### Properties
 | Property | Value | Description |
 | ---- | ----- | ----------- |
-| ENP_PROP_READONLY | 0x0010 | // только для чтения |
-| ENP_PROP_CONST | 0x0020 | // константа (сохраняется во флэш) |
-| ENP_PROP_ERROR | 0x0040 | // содержит код ошибки |
-| ENP_PROP_TRACE | 0x0080 | // вести трассировку |
-| ENP_PROP_MASK | 0x00F0 |  // маска свойства |
+| ENP_PROP_READONLY | 0x0010 | You can't change field from configurator |
+| ENP_PROP_CONST | 0x0020 | Field will be saved in non-volatile memory |
+| ENP_PROP_ERROR | 0x0040 | Error code field |
+| ENP_PROP_TRACE | 0x0080 | not implement |
+| ENP_PROP_MASK | 0x00F0 |  mask of property |
