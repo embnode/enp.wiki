@@ -2,6 +2,13 @@
 It is enp library. It used to create user interface in embedded projects. It саn be used in C and C++ applications. It doesn't use memory allocation. And can be simple add in your project. 
 Embedded node protocol can work with different interface. Such us UART, RS232, RS485, RS422, CAN.
 
+## Features
+* Low weight
+* Platform independent
+* No dynamic allocation required
+* C99 compatibility
+* There is a C ++ interface that may not be used for C programs
+
 ## File struct
 | file | describe |
 | ---- | ----- |
