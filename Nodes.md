@@ -65,3 +65,25 @@ After initialization you can add node in the list.
 ```C
 ENP_InsertNode(rootNodeList, sizeof(rootNodeList) / sizeof(ENP_Node_t));
 ```
+
+### Variable properties
+##### Types
+| Type | Value | Description |
+| ---- | ----- | ----------- |
+| ENP_TYPE_INT | 0x0001 |   integer 32 bit |
+| ENP_TYPE_UINT | 0x0002 |  unsigned integer 32 bit |
+| ENP_TYPE_BOOL | 0x0003 |  boolean |
+| ENP_TYPE_REAL | 0x0004 |  float 32bit |
+| ENP_TYPE_HEX | 0x0005 |   display integer in hex format |
+| ENP_TYPE_CHAR4 | 0x0006 | 4 chars (short name) |
+| ENP_TYPE_TIME |  0x0007 |  display integer in time format |
+| ENP_TYPE_MASK | 0x000F |  mask of type |
+
+##### Properties
+| Property | Value | Description |
+| ---- | ----- | ----------- |
+| ENP_PROP_READONLY | 0x0010 | // только для чтения |
+| ENP_PROP_CONST | 0x0020 | // константа (сохраняется во флэш) |
+| ENP_PROP_ERROR | 0x0040 | // содержит код ошибки |
+| ENP_PROP_TRACE | 0x0080 | // вести трассировку |
+| ENP_PROP_MASK | 0x00F0 |  // маска свойства |
