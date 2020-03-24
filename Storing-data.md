@@ -4,7 +4,7 @@ I can not use this feature if you want.
 
 ### Parameters storing
 Enp library have global parameters. (device id, change firmware flag). In the code it is ENP_Pars_t. It is shared struct for main application and bootloader.  
-For saving nodes data you have to use ENP_Save function. If a field in a node marked ENP_CONST property it function will save it field in non-volatile memory. Your application can restore ENP_CONST fields using ENP_LoadNode function.
+For saving nodes data you have to use ENP_Save function. If a field in a node marked ENP_CONST property it function will save it field in non-volatile memory. Your application can restore fields using ENP_LoadNode function.
 
 ### Data storing interface
 For storing data you have to implement two function ENP_FlashWrite and ENP_FlashErase. 
