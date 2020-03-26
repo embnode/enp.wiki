@@ -2,4 +2,4 @@
 
 ## Getting Started
 
- - [Embedded node protocol](/embnode/enp/wiki/Embedded-node-protocol)
+ - [Protocol](/embnode/enp/wiki/Embedded-node-protocol)
