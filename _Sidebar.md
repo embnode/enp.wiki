@@ -1,6 +1,6 @@
 ## [Home](/embnode/enp/wiki)
 
-## Discription
+## Description
 
  - [Protocol](/embnode/enp/wiki/Embedded-node-protocol)
  - [Data storing](/embnode/enp/wiki/Storing-data)
