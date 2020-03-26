@@ -1,5 +1,5 @@
-# [Home](/embnode/enp/wiki)
+## [Home](/embnode/enp/wiki)
 
-# Getting Started
+## Getting Started
 
  - [Installation](Installing-Betaflight)
