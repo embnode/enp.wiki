@@ -1,11 +1,11 @@
 # Intro
-Protocol ENP (Embedded Node Protocol) is transport level protocol according OSI model.
+Embedded Node Protocol (ENP) using for communicate with Embedded node Configurator .
 
 # Features
-1. It works on serial interface (etc. RS232, RS485, RS422, UART)
-2. Checksum protection
+1. It works on serial interface (etc. RS232, RS485, RS422, UART).
+2. Checksum protection.
 3. Long payload capability
-4. Identification request and responce packets
+4. Identification for request and responce packets.
 
 # Packet struct
 | header | ID | CMD | Lenght | Paylod | CRC16 |
