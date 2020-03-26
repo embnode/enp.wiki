@@ -2,4 +2,4 @@
 
 ## Getting Started
 
- - [Installation](Installing-Betaflight)
+ - [Embedded node protocol](Embedded node protocol)
