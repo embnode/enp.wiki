@@ -16,12 +16,7 @@ Protocol ENP (Embedded Node Protocol) is transport level protocol according OSI 
 For request packet header is 0xFACE. For response it is 0xCEFA
 
 ### ID
-It is id device in ENP network. Some device can be reserved (etc. id = 65535 for bootloader device).  
-Recomendation for assignment device id:  
-Gateway devices (etc. USB<->CAN, ethernet bridge)  
-17000 ... 18000  
-Reserved for developers  
-0...100  
+It is id device in ENP network.
 
 ### CMD
 | CMD | Discription|
