@@ -1,11 +1,6 @@
 # Intro
 Embedded Node Protocol (ENP) using for communicate with Embedded node Configurator.  
 
-# Features
-* Checksum protection.
-* Long payload capability
-* Identification for request and responce packets.
-
 # Packet struct
 | header | ID | Lenght | CMD | Paylod | CRC16 |
 | ------ | ------ | ------ | ------ | ------ | ------ |
