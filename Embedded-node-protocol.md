@@ -12,6 +12,9 @@ For request packet header is 0xFACE. For response it is 0xCEFA
 ### ID
 It is id device in ENP network.
 
+### Lenght
+It is the lenght of the payload in bytes plus one byte CMD.
+
 ### CMD
 The command field is used to interpret the data in the payload field.
 | CMD | Discription|
@@ -28,8 +31,6 @@ The command field is used to interpret the data in the payload field.
 | 0x44 | Firmware has been written |
 | 0x50 | Filesystem pack |
 
-### Lenght
-It is the lenght of the payload in bytes.
 ### Paylod
 Is is the data in the Embeddded node packet.
 ### CRC16
