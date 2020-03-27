@@ -1,11 +1,10 @@
 # Intro
-Embedded Node Protocol (ENP) using for communicate with Embedded node Configurator .
+Embedded Node Protocol (ENP) using for communicate with Embedded node Configurator.  
 
 # Features
-1. It works on serial interface (etc. RS232, RS485, RS422, UART).
-2. Checksum protection.
-3. Long payload capability
-4. Identification for request and responce packets.
+* Checksum protection.
+* Long payload capability
+* Identification for request and responce packets.
 
 # Packet struct
 | header | ID | CMD | Lenght | Paylod | CRC16 |
@@ -19,6 +18,7 @@ For request packet header is 0xFACE. For response it is 0xCEFA
 It is id device in ENP network.
 
 ### CMD
+The command field is used to interpret the data in the payload field.
 | CMD | Discription|
 | ------ | ------ |
 | 0x01 | Get number of nodes |
