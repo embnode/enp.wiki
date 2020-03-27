@@ -7,9 +7,9 @@ Embedded Node Protocol (ENP) using for communicate with Embedded node Configurat
 * Identification for request and responce packets.
 
 # Packet struct
-| header | ID | CMD | Lenght | Paylod | CRC16 |
+| header | ID | Lenght | CMD | Paylod | CRC16 |
 | ------ | ------ | ------ | ------ | ------ | ------ |
-| 2 byte | 2 byte | 1 byte | 2 byte | 0...65535 byte | 2 byte |
+| 2 byte | 2 byte | 2 byte | 1 byte | 0...65535 byte | 2 byte |
 
 ### Header
 For request packet header is 0xFACE. For response it is 0xCEFA
